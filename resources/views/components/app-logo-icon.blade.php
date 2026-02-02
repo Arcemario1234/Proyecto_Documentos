@@ -1,0 +1,1 @@
+<img src="{{ asset('images/UpdsLogo.png') }}" {{ $attributes->merge(['class' => 'w-40 h-auto']) }} alt="App Logo Icon" />
